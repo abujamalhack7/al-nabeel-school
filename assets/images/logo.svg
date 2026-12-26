@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="شعار مدارس النبيل الأهلية - Al-Nabeel Private Schools">
+  <defs>
+    <linearGradient id="nbShield_color" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F2647"/>
+      <stop offset="100%" stop-color="#071529"/>
+    </linearGradient>
+    <linearGradient id="nbArch_color" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#10326B"/>
+    </linearGradient>
+    <linearGradient id="nbGold_color" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5CB92"/>
+      <stop offset="50%" stop-color="#C5A059"/>
+      <stop offset="100%" stop-color="#9E7C38"/>
+    </linearGradient>
+  </defs>
+  <path d="M60,6 L104,20 C104,20 105,61 95,82 C86,100 60,114 60,114 C60,114 34,100 25,82 C15,61 16,20 16,20 Z"
+        fill="url(#nbShield_color)" stroke="url(#nbGold_color)" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M60,13.5 L97,25.5 C97,25.5 98,60 89,78.5 C81,93.5 60,105.5 60,105.5 C60,105.5 39,93.5 31,78.5 C22,60 23,25.5 23,25.5 Z"
+        fill="none" stroke="#C5A059" stroke-width="1.2" opacity="0.65" stroke-linejoin="round"/>
+  <path d="M34,70 L34,47 C34,33 45.5,23 60,23 C74.5,23 86,33 86,47 L86,70 Z"
+        fill="url(#nbArch_color)"/>
+  <path d="M37.5,70 L37.5,48 C37.5,36 47.5,26.5 60,26.5 C72.5,26.5 82.5,36 82.5,48 L82.5,70"
+        fill="none" stroke="#E5CB92" stroke-width="1.1" opacity="0.6"/>
+  <g transform="translate(60,44)">
+    <rect x="-8.5" y="-8.5" width="17" height="17" transform="rotate(45)" fill="none" stroke="#E5CB92" stroke-width="1.2" opacity="0.8"/>
+    <rect x="-8.5" y="-8.5" width="17" height="17" fill="none" stroke="#C5A059" stroke-width="1.2" opacity="0.8"/>
+    <path d="M0,-13.5 L3.2,-3.2 L13.5,0 L3.2,3.2 L0,13.5 L-3.2,3.2 L-13.5,0 L-3.2,-3.2 Z" fill="url(#nbGold_color)"/>
+    <circle cx="0" cy="0" r="2.7" fill="#071529"/>
+  </g>
+  <path d="M60,86.5 C51,79.5 38.5,78.5 28.5,82 L28.5,63.5 C38.5,60 51,62 60,70 C69,62 81.5,60 91.5,63.5 L91.5,82 C81.5,78.5 69,79.5 60,86.5 Z"
+        fill="#FFFFFF"/>
+  <path d="M60,86.5 L60,70" stroke="#0B1F3A" stroke-width="1.9" stroke-linecap="round"/>
+  <path d="M33,77 C41,74.5 50,75.5 56.5,80.5" fill="none" stroke="#C5A059" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M87,77 C79,74.5 70,75.5 63.5,80.5" fill="none" stroke="#C5A059" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M33,71.5 C41,69 50,70 56.5,74.8" fill="none" stroke="#1D4ED8" stroke-width="1.1" stroke-linecap="round" opacity="0.7"/>
+  <path d="M87,71.5 C79,69 70,70 63.5,74.8" fill="none" stroke="#1D4ED8" stroke-width="1.1" stroke-linecap="round" opacity="0.7"/>
+  <path d="M40,92 L80,92 L76,97 L44,97 Z" fill="url(#nbGold_color)"/>
+  <circle cx="60" cy="100.8" r="2.2" fill="#E5CB92"/>
+</svg>
